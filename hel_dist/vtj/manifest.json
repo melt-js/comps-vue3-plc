@@ -1,0 +1,14 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-plc",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Plc",
+  "assetsLibrary": "MeltCompsVue3PlcMaterial",
+  "components": [
+    "PlcTagMonitor",
+    "PlcAlarmPanel"
+  ],
+  "material": "416bf6f1d308d234/material.js",
+  "hel": "416bf6f1d308d234/hel.js",
+  "umd": "416bf6f1d308d234/umd.js"
+}
